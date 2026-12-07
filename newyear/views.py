@@ -7,3 +7,5 @@ def newyear_view(request):
         return HttpResponse("YES HAPPY NEW YEAR")
     else:
         return HttpResponse("NO")
+
+    
