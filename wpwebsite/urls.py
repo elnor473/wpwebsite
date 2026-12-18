@@ -22,5 +22,5 @@ urlpatterns = [
     path('hello/',include('hello.urls')),
     path('website/',include('website.urls')),
     path('newyear/',include('newyear.urls')),
-
+    path('tasks/',include('tasks.urls')),
 ]

@@ -1,11 +1,8 @@
-from django.http import HttpResponse
-from datetime import date
-
-def newyear_view(request):
-    today= date.today()
-    if today.month==12 and today.day==25:
-        return HttpResponse("YES HAPPY NEW YEAR")
-    else:
-        return HttpResponse("NO")
+from django.shortcuts import render
+import datetime
+now = datetime.datetime.now()
+def index(request):
+        return render(request, "newyear/index.html", 
+                      {"newyear": now.month== 1 and now.day==1})
 
     

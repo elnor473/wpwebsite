@@ -2,5 +2,5 @@ from django.urls import path
 from.import views
 
 urlpatterns = [
-    path('',views.newyear_view, name='newyear'),
+    path('',views.index, name='index'),
 ]

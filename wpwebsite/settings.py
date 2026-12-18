@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'hello',
     'website',
     'newyear',
+    'tasks',
 ]
 
 MIDDLEWARE = [
